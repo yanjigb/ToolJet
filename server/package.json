@@ -35,7 +35,7 @@
     "typeorm": "ts-node -r tsconfig-paths/register ./node_modules/typeorm/cli.js --config ormconfig.ts"
   },
   "dependencies": {
-    "@casl/ability": "^5.3.1",
+    "@casl/ability": "^6.7.5",
     "@nestjs-modules/mailer": "^1.11.2",
     "@nestjs/common": "^8.0.0",
     "@nestjs/config": "^1.0.0",
